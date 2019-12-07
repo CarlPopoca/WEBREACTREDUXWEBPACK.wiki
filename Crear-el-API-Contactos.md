@@ -1,13 +1,14 @@
 
 Crear un proyecto ASP NET Core 2.2 con la plantilla API.
 
-Creado el proyecto agregue una carpeta con nombre Models y agregar una Clase con nombre ContactosDBContext para sea la clase que nos permitira enlazarlas los Modelos
-	con la Base de Datos.
+Creado el proyecto agregue una carpeta con nombre Models y agregar una Clase con nombre ContactosDBContext para sea la clase que nos permitira enlazarlas los Modelos con la Base de Datos.
 
 Ir a Herramientas >Administrador de Paquetes Nuget y dar clic en la opción Administrar paquetes Nuget para la Solución:
 
-	a)De clic en Examinar y escriba Microsoft.EntityFrameworkCore, seleccione la ultima versión estable  y de clic en el botón Install.
-	b)De clic en Examinar y escriba Microsoft.AspNetCore.Cors, seleccione la ultima versión estable  y de clic en el botón Install.
+	a)De clic en Examinar y escriba Microsoft.EntityFrameworkCore, seleccione la ultima versión estable  y de clic en 
+        el botón Install.
+	b)De clic en Examinar y escriba Microsoft.AspNetCore.Cors, seleccione la ultima versión estable  y de clic en el 
+        botón Install.
 
 Agregue la clase Contactos dentro de la carpeta Models y anexe lo siguiente:
 
@@ -52,10 +53,10 @@ Agregue la clase Contactos dentro de la carpeta Models y anexe lo siguiente:
            [DisplayName("Sexo")]
            [Required]
            public string Sexo { get; set; }
-
 	}
 
-	Nota: Esta Clase no se generara en la BD cuando ejecute los comandos de migración porque la anotación ScaffoldColumn se establecio a false.
+	Nota: Esta Clase no se generara en la BD cuando ejecute los comandos de migración porque la anotación 
+        ScaffoldColumn se establecio a false.
 
 Agregue lo siguiente a la clase ContactosDBContext (Control + . hace que el IDE le proporcione la librería recomendada)
 
@@ -70,7 +71,8 @@ Agregue lo siguiente a la clase ContactosDBContext (Control + . hace que el IDE 
 En el archivo appsettings.json agregue lo siguiente para la cadena de Conexión.
 
 	"ConnectionStrings": {
-	   "ContactosConnection": "Server=201701839-POAC\\SQLEXPRESS;Database=ContactosDB;Trusted_Connection=True;MultipleActiveResultSets=true;"
+	   "ContactosConnection": "Server=201701839- 
+            POAC\\SQLEXPRESS;Database=ContactosDB;Trusted_Connection=True;MultipleActiveResultSets=true;"
          }
 
 En el archivo Startup.cs en el metodo ConfigureServices agregue lo siguiente:
@@ -80,7 +82,8 @@ En el archivo Startup.cs en el metodo ConfigureServices agregue lo siguiente:
             services.AddMvc()
                 .SetCompatibilityVersion(CompatibilityVersion.Version_2_2)
                 .AddJsonOptions(Options=> {
-                    //Se anula que la serialización de keys( keys son las propiedades de una clase) de json convierta las primeras letras 
+                    //Se anula que la serialización de keys( keys son las propiedades de una clase) de json convierta las 
+                   primeras letras 
                     //en minuscula para que sea igual al de la clase.
                     var resolver = Options.SerializerSettings.ContractResolver;
                     if (resolver != null)
@@ -89,7 +92,8 @@ En el archivo Startup.cs en el metodo ConfigureServices agregue lo siguiente:
                     }
                         
                 });
-            services.AddDbContext<ContactosDBContext>(options => options.UseSqlServer(Configuration.GetConnectionString("ContactosConnection")));
+            services.AddDbContext<ContactosDBContext>(options => 
+               options.UseSqlServer(Configuration.GetConnectionString("ContactosConnection")));
 	    //Directiva del mismo origen, impide que un sitio malintencionado lea datos confidenciales. 
 	    services.AddCors();
         }
@@ -104,7 +108,6 @@ En el archivo Startup.cs en el metodo Configure agregue lo siguiente:
             }
             else
             {
-                // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
                 app.UseHsts();
             }
             //Se agrega que sitios pueden consumir los servicios y metodos que contenga la API

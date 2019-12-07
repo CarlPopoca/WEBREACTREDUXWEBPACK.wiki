@@ -117,7 +117,7 @@ Agregue lo siguiente al archivo index.html:
       </div>
       <script src="dist/main.js" charset="utf-8"></script>
     </body>
-  </html>
+   </html>
 	
 Abra el archivo package.json y agregue dentro de la sección scripts lo siguiente:
 

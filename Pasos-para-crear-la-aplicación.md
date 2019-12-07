@@ -30,18 +30,15 @@ Facilitar la compilación y generación del proyecto, hay que instalar un servid
 
 	npm install webpack-dev-server
 
-
 Crear el archivo de configuración que webpack utilizara para crear todos los componentes ejecutando el siguiente comando en la raiz del proyecto:
 
 	fsutil file createnew webpack.config.js 0
 
-Configurar el archivo webpack.config.js:
+El archivo webpack.config.js necesita tener originalmente las siguientes cosas:
 
-	Este archivo necesita tener originalmente las siguientes cosas:
-
-	mode: Webpack optimizara nuestro bundle segun el modo que utilicemos.
-	entry: Dirección a nuestro archivo de entrada
-	output: Webpack generara un archivo de salida, donde tendremos todo lo que llegue a procesar webpack.
+mode: Webpack optimizara nuestro bundle segun el modo que utilicemos.
+entry: Dirección a nuestro archivo de entrada
+output: Webpack generara un archivo de salida, donde tendremos todo lo que llegue a procesar webpack.
 
 Ejecute el siguiente comando para usar el archivo webpack.config.js como configuración:
 
@@ -49,9 +46,9 @@ Ejecute el siguiente comando para usar el archivo webpack.config.js como configu
 
 Agregue dentro del archivo webpack.config.js lo siguiente:
 	
-var htmlWebpackPlugin = require('html-webpack-plugin');
-var path = require('path');
-module.exports = {
+  var htmlWebpackPlugin = require('html-webpack-plugin');
+  var path = require('path');
+  module.exports = {
     devServer: {
         contentBase: path.join(__dirname, 'dist'),
         compress: true,
@@ -108,19 +105,19 @@ Crear la carpeta src y dentro realizar las siguientes acciones:
 
 Agregue lo siguiente al archivo index.html:
 
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Aplicación de Contactos</title>
-  </head>
-  <body>
-    <div id="root">
+  <!DOCTYPE html>
+  <html lang="en" dir="ltr">
+    <head>
+      <meta charset="utf-8">
+      <title>Aplicación de Contactos</title>
+    </head>
+    <body>
+      <div id="root">
       
-    </div>
-    <script src="dist/main.js" charset="utf-8"></script>
-  </body>
-</html>
+      </div>
+      <script src="dist/main.js" charset="utf-8"></script>
+    </body>
+  </html>
 	
 Abra el archivo package.json y agregue dentro de la sección scripts lo siguiente:
 

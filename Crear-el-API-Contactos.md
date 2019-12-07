@@ -91,7 +91,6 @@ En el archivo Startup.cs en el metodo ConfigureServices agregue lo siguiente:
                     {
                         (resolver as DefaultContractResolver).NamingStrategy = null;
                     }
-                        
                 });;
             services.AddDbContext<ContactosDBContext>(options => 
                options.UseSqlServer(Configuration.GetConnectionString("ContactosConnection")));
@@ -223,7 +222,6 @@ Despues de que se genere el código automaticamente dentro de cada metodo realic
                 Sexo = contactosViewModel.Sexo
             });
             await _context.SaveChangesAsync();
-
             return CreatedAtAction("GetContactos", new { id = contactosViewModel.Id }, contactosViewModel);
         }
 

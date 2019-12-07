@@ -105,8 +105,8 @@ Crear la carpeta src y dentro realizar las siguientes acciones:
 
 Agregue lo siguiente al archivo index.html:
 
-  <!DOCTYPE html>
-  <html lang="en" dir="ltr">
+    <!DOCTYPE html>
+    <html lang="en" dir="ltr">
     <head>
       <meta charset="utf-8">
       <title>Aplicación de Contactos</title>
@@ -130,8 +130,7 @@ Integrar los cambios que se vayan haciendo al archivo main.js
 Compilar e integrar los cambios que se hayan hecho ejecute el siguiente comando:
 
 	npx webpack-dev-server -d
-	Nota: Se recomienda que una vez instalado el servidor de desarrollo se ejecute este comando en lugar de npx webpack -d ya que permitira que se trabaje
-	más rapido
+	Nota: Se recomienda que una vez instalado el servidor de desarrollo se ejecute este comando en lugar de npx webpack -d ya que permitira que se trabaje más rapido
 
 Añadir carpeta node_modules a repositorio de github, siga las siguientes instrucciones****
 

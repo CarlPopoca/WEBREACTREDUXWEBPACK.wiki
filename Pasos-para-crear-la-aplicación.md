@@ -100,30 +100,30 @@ Agregue dentro del archivo webpack.config.js lo siguiente:
 
 Crear la carpeta src y dentro realizar las siguientes acciones:
 
-	- Crear archivo index.html
-	- Crear archivo index.js
+	Crear archivo index.html
+	Crear archivo index.js
 
 Agregue lo siguiente al archivo index.html:
 
     <!DOCTYPE html>
     <html lang="en" dir="ltr">
-    <head>
-      <meta charset="utf-8">
-      <title>Aplicación de Contactos</title>
-    </head>
-    <body>
+     <head>
+       <meta charset="utf-8">
+       <title>Aplicación de Contactos</title>
+     </head>
+     <body>
       <div id="root">
       
       </div>
-      <script src="dist/main.js" charset="utf-8"></script>
-    </body>
-   </html>
+        <script src="dist/main.js" charset="utf-8"></script>
+      </body>
+    </html>
 	
 Abra el archivo package.json y agregue dentro de la sección scripts lo siguiente:
 
 	"start": "webpack-dev-server --mode development"
 
-Integrar los cambios que se vayan haciendo al archivo main.js
+Integrar los cambios que se vayan haciendo al archivo main.js:
 
 	npx webpack -d
 
@@ -132,9 +132,9 @@ Compilar e integrar los cambios que se hayan hecho ejecute el siguiente comando:
 	npx webpack-dev-server -d
 	Nota: Se recomienda que una vez instalado el servidor de desarrollo se ejecute este comando en lugar de npx webpack -d ya que permitira que se trabaje más rapido
 
-Añadir carpeta node_modules a repositorio de github, siga las siguientes instrucciones****
+Añadir carpeta node_modules a repositorio de github, siga las siguientes instrucciones:
 
-	- Abra el archivo .gitignore y quite la línea de código /node_modules
+	Abra el archivo .gitignore y quite la línea de código /node_modules
 
 	Nota: Se recomienta que no la quite ya que ocupara muchos megas en el repositorio y además se pueden descargar todas las librerías ejecutando el 
 	comando npm install sobre la carpeta de la aplicación, ya que todas las dependencias estan declaradas en el archivo package.json

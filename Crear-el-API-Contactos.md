@@ -149,10 +149,10 @@ la tabla Contactos con el Entity Framework, quedaran los cambios de la siguiente
               var list = new List<ContactosViewModel>();
               var contactos = await _context.Contactos.ToListAsync();
               list.AddRange(contactos.Select(item => new ContactosViewModel {
-                Id = item.Id,
-                Nombre = item.Nombre,
-                Celular = item.Celular,
-                Sexo = item.Sexo
+                 Id = item.Id,
+                 Nombre = item.Nombre,
+                 Celular = item.Celular,
+                 Sexo = item.Sexo
               }));
 
               return list;

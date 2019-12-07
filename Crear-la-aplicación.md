@@ -1,3 +1,4 @@
+
 Abra un cmd y posicionese en la carpeta donde tendra el codigo del aplicativo, y ejecute el siguiente comando:
 	
 	create-react-app webreactreduxwebpackcontactos
@@ -8,7 +9,9 @@ Crear el package.json con lo basico, vaya a la carpeta del proyecto webreactredu
 
 Comandos para la configuración de la aplicación
 
-	yarn add react react-dom react-router react-router-dom bootstrap reactstrap react-bootstrap redux react-redux redux-devtools-extension redux-thunk react-fetch react-confirm-alert react-md-spinner @fortawesome/fontawesome-svg-core @fortawesome/free-solid-svg-icons @fortawesome/react-fontawesome @fortawesome/free-brands-svg-icons axios
+	yarn add react react-dom react-router react-router-dom bootstrap reactstrap react-bootstrap redux react-redux 
+        redux-devtools-extension redux-thunk react-fetch react-confirm-alert react-md-spinner @fortawesome/fontawesome- 
+        svg-core @fortawesome/free-solid-svg-icons @fortawesome/react-fontawesome @fortawesome/free-brands-svg-icons axios
 	
 	npm install path @babel/core @babel/preset-react babel-loader --save
 
@@ -30,15 +33,16 @@ Facilitar la compilación y generación del proyecto, hay que instalar un servid
 
 	npm install webpack-dev-server
 
+
 Crear el archivo de configuración que webpack utilizara para crear todos los componentes ejecutando el siguiente comando en la raiz del proyecto:
 
 	fsutil file createnew webpack.config.js 0
 
-El archivo webpack.config.js necesita tener originalmente las siguientes cosas:
+El archivo webpack.config.js contiene las siguientes cosas:
 
-mode: Webpack optimizara nuestro bundle segun el modo que utilicemos.
-entry: Dirección a nuestro archivo de entrada
-output: Webpack generara un archivo de salida, donde tendremos todo lo que llegue a procesar webpack.
+	mode: Webpack optimizara nuestro bundle segun el modo que utilicemos
+	entry: Dirección a nuestro archivo de entrada
+	output: Webpack generara un archivo de salida, donde tendremos todo lo que llegue a procesar webpack
 
 Ejecute el siguiente comando para usar el archivo webpack.config.js como configuración:
 
@@ -46,9 +50,9 @@ Ejecute el siguiente comando para usar el archivo webpack.config.js como configu
 
 Agregue dentro del archivo webpack.config.js lo siguiente:
 	
-    var htmlWebpackPlugin = require('html-webpack-plugin');
-    var path = require('path');
-    module.exports = {
+   var htmlWebpackPlugin = require('html-webpack-plugin');
+   var path = require('path');
+   module.exports = {
     devServer: {
         contentBase: path.join(__dirname, 'dist'),
         compress: true,
@@ -93,10 +97,10 @@ Agregue dentro del archivo webpack.config.js lo siguiente:
         new htmlWebpackPlugin(
             {
                 template: './src/index.html'
-              }
-          )
-      ]
-    }
+            }
+        )
+    ]
+   }
 
 Crear la carpeta src y dentro realizar las siguientes acciones:
 
@@ -105,19 +109,18 @@ Crear la carpeta src y dentro realizar las siguientes acciones:
 
 Agregue lo siguiente al archivo index.html:
 
-    <!DOCTYPE html>
-    <html lang="en" dir="ltr">
-     <head>
-       <meta charset="utf-8">
-       <title>Aplicación de Contactos</title>
+   <!DOCTYPE html>
+   <html lang="en" dir="ltr">
+      <head>
+         <meta charset="utf-8">
+         <title>Aplicación de Contactos</title>
      </head>
      <body>
-      <div id="root">
-      
-      </div>
+        <div id="root">
+        </div>
         <script src="dist/main.js" charset="utf-8"></script>
-      </body>
-    </html>
+     </body>
+   </html>
 	
 Abra el archivo package.json y agregue dentro de la sección scripts lo siguiente:
 
@@ -130,12 +133,15 @@ Integrar los cambios que se vayan haciendo al archivo main.js:
 Compilar e integrar los cambios que se hayan hecho ejecute el siguiente comando:
 
 	npx webpack-dev-server -d
-	Nota: Se recomienda que una vez instalado el servidor de desarrollo se ejecute este comando en lugar de npx webpack -d ya que permitira que se trabaje más rapido
+
+	Nota: Se recomienda que una vez instalado el servidor de desarrollo se ejecute este comando en lugar de npx 
+        webpack -d ya que permitira que se trabaje más rapido.
 
 Añadir carpeta node_modules a repositorio de github, siga las siguientes instrucciones:
 
 	Abra el archivo .gitignore y quite la línea de código /node_modules
 
-	Nota: Se recomienta que no la quite ya que ocupara muchos megas en el repositorio y además se pueden descargar todas las librerías ejecutando el 
-	comando npm install sobre la carpeta de la aplicación, ya que todas las dependencias estan declaradas en el archivo package.json
+	Nota: Se recomienta que no la quite ya que ocupara muchos megas en el repositorio y además se pueden descargar 
+        todas las librerías ejecutando el comando npm install sobre la carpeta de la aplicación, ya que todas las 
+        dependencias estan declaradas en el archivo package.json.
 

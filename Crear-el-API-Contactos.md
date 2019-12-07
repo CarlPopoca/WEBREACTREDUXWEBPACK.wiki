@@ -5,9 +5,9 @@ Creado el proyecto agregue una carpeta con nombre Models y agregar una Clase con
 
 Ir a Herramientas >Administrador de Paquetes Nuget y dar clic en la opción Administrar paquetes Nuget para la Solución:
 
-	a)De clic en Examinar y escriba Microsoft.EntityFrameworkCore, seleccione la ultima versión estable  y de clic en 
+	a) De clic en Examinar y escriba Microsoft.EntityFrameworkCore, seleccione la ultima versión estable  y de clic en 
         el botón Install.
-	b)De clic en Examinar y escriba Microsoft.AspNetCore.Cors, seleccione la ultima versión estable  y de clic en el 
+	b) De clic en Examinar y escriba Microsoft.AspNetCore.Cors, seleccione la ultima versión estable  y de clic en el 
         botón Install.
 
 Agregue la clase Contactos dentro de la carpeta Models y anexe lo siguiente:

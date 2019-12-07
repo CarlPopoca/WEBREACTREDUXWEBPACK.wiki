@@ -2,13 +2,17 @@
 
 Crear un proyecto ASP NET Core 2.2 con la plantilla API
 
-Creado el proyecto agregue una carpeta con nombre Models y agregar una Clase con nombre ContactosDBContext para sea la clase que nos permitira enlazarlas los Modelos
-	con la Base de Datos.
-Ir a Herramientas >Administrador de Paquetes Nuget y dar clic en la opción Administrar paquetes Nuget para la Solución.
-	a)De clic en Examinar y escriba Microsoft.EntityFrameworkCore, seleccione la ultima versión estable  y de clic en el botón Install.
-	b)De clic en Examinar y escriba Microsoft.AspNetCore.Cors, seleccione la ultima versión estable  y de clic en el botón Install.
+Creado el proyecto agregue una carpeta con nombre Models y agregar una Clase con nombre ContactosDBContext para sea la clase que nos permitira enlazarlas los Modeloscon la Base de Datos.
+
+Ir a Herramientas >Administrador de Paquetes Nuget y dar clic en la opción Administrar paquetes Nuget para la Solución, y realice los siguientes pasos:
+
+	a) De clic en Examinar y escriba Microsoft.EntityFrameworkCore, seleccione la ultima versión estable  y de clic en 
+        el botón Install.
+	b) De clic en Examinar y escriba Microsoft.AspNetCore.Cors, seleccione la ultima versión estable  y de clic en el 
+        botón Install.
 
 Agregue la clase Contactos dentro de la carpeta Models y anexe lo siguiente:
+
  	public class Contactos
     	{
         	[Key]
@@ -53,25 +57,25 @@ Agregue la clase ContactosViewModel dentro de la carpeta Models y anexe lo sigui
 
 	    }
 
-	Nota: Esta Clase no se generara en la BD cuando ejecute los comandos de migración porque la anotación ScaffoldColumn se establecio a false
+	Nota: Esta Clase no se generara en la BD cuando ejecute los comandos de migración porque la anotación 
+        ScaffoldColumn se establecio a false
 
-6.-Agregue lo siguiente a la clase ContactosDBContext (Control + . hace que el IDE le proporcione la librería recomendada)
+Agregue lo siguiente a la clase ContactosDBContext (Control + . hace que el IDE le proporcione la librería recomendada)
 
     public class ContactosDBContext:DbContext
     {
-        
         public ContactosDBContext(DbContextOptions<ContactosDBContext> options) : base(options)
         {
         }
         public DbSet<Contactos> Contactos { get; set; }
-
     }
 
 En el archivo appsettings.json agregue lo siguiente para la cadena de Conexión.
 
    "ConnectionStrings": {
-    "ContactosConnection": "Server=201701839-POAC\\SQLEXPRESS;Database=ContactosDB;Trusted_Connection=True;MultipleActiveResultSets=true;"
-  }
+    "ContactosConnection": "Server=201701839- 
+        POAC\\SQLEXPRESS;Database=ContactosDB;Trusted_Connection=True;MultipleActiveResultSets=true;"
+   }
 
 En el archivo Startup.cs en el metodo ConfigureServices agregue lo siguiente:
 
@@ -80,8 +84,8 @@ En el archivo Startup.cs en el metodo ConfigureServices agregue lo siguiente:
             services.AddMvc()
                 .SetCompatibilityVersion(CompatibilityVersion.Version_2_2)
                 .AddJsonOptions(Options=> {
-                    //Se anula que la serialización de keys( keys son las propiedades de una clase) de json convierta las primeras letras 
-                    //en minuscula para que sea igual al de la clase.
+                    //Se anula que la serialización de keys( keys son las propiedades de una clase) de json convierta las 
+                    // primeras letras en minuscula para que sea igual al de la clase.
                     var resolver = Options.SerializerSettings.ContractResolver;
                     if (resolver != null)
                     {
@@ -89,8 +93,9 @@ En el archivo Startup.cs en el metodo ConfigureServices agregue lo siguiente:
                     }
                         
                 });;
-            services.AddDbContext<ContactosDBContext>(options => options.UseSqlServer(Configuration.GetConnectionString("ContactosConnection")));
-	    //Directiva del mismo origen, impide que un sitio malintencionado lea datos confidenciales. 
+            services.AddDbContext<ContactosDBContext>(options => 
+               options.UseSqlServer(Configuration.GetConnectionString("ContactosConnection")));
+	       //Directiva del mismo origen, impide que un sitio malintencionado lea datos confidenciales. 
 	    services.AddCors();
         }
 En el archivo Startup.cs en el metodo Configure agregue lo siguiente:
@@ -103,12 +108,10 @@ En el archivo Startup.cs en el metodo Configure agregue lo siguiente:
             }
             else
             {
-                // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
                 app.UseHsts();
             }
             //Se agrega que sitios pueden consumir los servicios y metodos que contenga la API
             app.UseCors(options => options.WithOrigins("http://localhost:3000"));
-
             app.UseHttpsRedirection();
             app.UseMvc();
         }
@@ -127,7 +130,6 @@ De clic derecho sobre la carpeta Controller>Agregar>Controlador y de clic sobre 
 	c)Escriba como nombre de controlador ContactosController
 
 Despues de que se genere el código automaticamente dentro de cada metodo realice la busqueda, insercción, modificación y eliminación ocupando la clase Contactos y retorne en la función que se necesite la clase ContactosViewModels para encapsular la clase Contactos que se mapea con la tabla Contactos con el Entity Framework, quedaran los cambios de la siguiente manera:
-
 	
      [Route("api/[controller]")]
     [ApiController]

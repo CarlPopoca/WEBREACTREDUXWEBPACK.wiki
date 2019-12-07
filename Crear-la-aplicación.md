@@ -50,57 +50,57 @@ Ejecute el siguiente comando para usar el archivo webpack.config.js como configu
 
 Agregue dentro del archivo webpack.config.js lo siguiente:
 	
-   var htmlWebpackPlugin = require('html-webpack-plugin');
-   var path = require('path');
-   module.exports = {
-    devServer: {
-        contentBase: path.join(__dirname, 'dist'),
-        compress: true,
-        port: 3000
-      },
-    entry:{
-        main: './src/index.js'
-    } ,
-    output: {
-      path: path.join(__dirname, 'dist'),
-      filename: '[name].js'
-    },
-    resolve: {
-        extensions: ['.js', '.jsx', '.css', '.scv']
-      },
-    module: {
-      rules: [
-        {
-          test: /\.js$/,
-          exclude: /node_modules/,
-          use: {
-            loader: 'babel-loader',
-            options: {
-              presets: ['@babel/preset-react']
-            }
-          }
+      var htmlWebpackPlugin = require('html-webpack-plugin');
+      var path = require('path');
+      module.exports = {
+       devServer: {
+           contentBase: path.join(__dirname, 'dist'),
+           compress: true,
+           port: 3000
         },
-        {
-            test: /\.css$/i,
-            use: ['style-loader', 'css-loader'],
-        },
-        {
-            test: /\.(png|jpe?g|gif|svg|eot|ttf|woff|woff2)$/i,
-            loader: 'url-loader',
-            options: {
-              limit: 8192,
-            },
-        },
-      ]
-    },
-    plugins:[
-        new htmlWebpackPlugin(
-            {
-                template: './src/index.html'
-            }
-        )
-    ]
-   }
+       entry:{
+           main: './src/index.js'
+       } ,
+       output: {
+         path: path.join(__dirname, 'dist'),
+         filename: '[name].js'
+       },
+       resolve: {
+           extensions: ['.js', '.jsx', '.css', '.scv']
+         },
+       module: {
+         rules: [
+           {
+             test: /\.js$/,
+             exclude: /node_modules/,
+             use: {
+               loader: 'babel-loader',
+               options: {
+                 presets: ['@babel/preset-react']
+               }
+             }
+           },
+           {
+               test: /\.css$/i,
+               use: ['style-loader', 'css-loader'],
+           },
+           {
+               test: /\.(png|jpe?g|gif|svg|eot|ttf|woff|woff2)$/i,
+               loader: 'url-loader',
+               options: {
+                 limit: 8192,
+               },
+           },
+         ]
+       },
+       plugins:[
+           new htmlWebpackPlugin(
+               {
+                   template: './src/index.html'
+               }
+           )
+       ]
+      }
 
 Crear la carpeta src y dentro realizar las siguientes acciones:
 

@@ -46,9 +46,9 @@ Ejecute el siguiente comando para usar el archivo webpack.config.js como configu
 
 Agregue dentro del archivo webpack.config.js lo siguiente:
 	
-  var htmlWebpackPlugin = require('html-webpack-plugin');
-  var path = require('path');
-  module.exports = {
+    var htmlWebpackPlugin = require('html-webpack-plugin');
+    var path = require('path');
+    module.exports = {
     devServer: {
         contentBase: path.join(__dirname, 'dist'),
         compress: true,
@@ -93,10 +93,10 @@ Agregue dentro del archivo webpack.config.js lo siguiente:
         new htmlWebpackPlugin(
             {
                 template: './src/index.html'
-            }
-        )
-    ]
-  }
+              }
+          )
+      ]
+    }
 
 Crear la carpeta src y dentro realizar las siguientes acciones:
 

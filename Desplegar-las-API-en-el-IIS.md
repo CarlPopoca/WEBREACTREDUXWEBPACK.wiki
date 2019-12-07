@@ -15,7 +15,7 @@ Abrir el proyecto de WEBAPICORE_2.2._CONTACTOS y realice los siguientes pasos:
 	* Dar clic en la opción Carpeta y elija la ruta donde se generara la carpeta de publicación
 	* Presione el botón de publicar
 
-Copie la carpeta de publicación que se genero y copiela en una ruta diferente, va a ser la que se establecera en el IIS
+Copie la carpeta de publicación que se genero y copiela en una ruta diferente, va a ser la que se establecera en el IIS.
 
 Abra el administrador de Internet Information Serices (IIS) y siga las siguientes instrucciones:
 	

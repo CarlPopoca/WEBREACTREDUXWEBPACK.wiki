@@ -1,5 +1,3 @@
-*********Creación de proyecto webreactreduxwebpackcontactos ********
-
 Abra un cmd y posicionese en la carpeta donde tendra el codigo del aplicativo, y ejecute el siguiente comando:
 	
 	create-react-app webreactreduxwebpackcontactos
@@ -45,11 +43,11 @@ Configurar el archivo webpack.config.js:
 	entry: Dirección a nuestro archivo de entrada
 	output: Webpack generara un archivo de salida, donde tendremos todo lo que llegue a procesar webpack.
 
-	Ejecute el siguiente comando para usar el archivo webpack.config.js como configuración:
+Ejecute el siguiente comando para usar el archivo webpack.config.js como configuración:
 
 	webpack webpack.config.js
 
-	Agregue dentro del archivo webpack.config.js lo siguiente:
+Agregue dentro del archivo webpack.config.js lo siguiente:
 	
 var htmlWebpackPlugin = require('html-webpack-plugin');
 var path = require('path');
@@ -108,7 +106,7 @@ Crear la carpeta src y dentro realizar las siguientes acciones:
 	- Crear archivo index.html
 	- Crear archivo index.js
 
-	Agregue lo siguiente al archivo index.html:
+Agregue lo siguiente al archivo index.html:
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr">

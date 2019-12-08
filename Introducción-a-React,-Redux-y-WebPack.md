@@ -11,6 +11,4 @@ Con sentenciás como el render y el return se puede construir html dinámico con
 
 Tambien se pueden integrar otras tecnologías como GraphQL que permite reducir el número de objetos y atributos que puede recibir el cliente cuando se consumen APIS y Firebase Database Real Time la base de datos ideal para desarrollar aplicaciones que muestren los cambios que puede tener la información instantaneamente.
 
-Dicho lo anterior, procederemos a realizar los pasos para crear la aplicación:
-
 

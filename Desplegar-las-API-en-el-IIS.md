@@ -3,7 +3,7 @@ Instale IIS en su equipo yendo a activar caracteristicas de windows y dando clic
 Vaya a la ruta C:\inetpub\wwwroot y de clic derecho sobre esta carpeta, después de clic en la pestaña seguridad y 
 	otorguele control total a Usuarios, IIS_IUSRS y a Administradores.
 
-r a la siguiente ruta y descargar el ASP.NET Core mas reciente recomendado, o el que corresponda de acuerdo a la versión
+Ir a la siguiente ruta y descargar el ASP.NET Core mas reciente recomendado, o el que corresponda de acuerdo a la versión
 	que trabajo:
 
 	https://dotnet.microsoft.com/download/dotnet-core

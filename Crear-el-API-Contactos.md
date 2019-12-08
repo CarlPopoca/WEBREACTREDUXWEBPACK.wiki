@@ -58,7 +58,7 @@ Agregue la clase ContactosViewModel dentro de la carpeta Models y anexe lo sigui
 	Nota: Esta Clase no se generara en la BD cuando ejecute los comandos de migración porque la anotación 
         ScaffoldColumn se establecio a false.
 
-Agregue lo siguiente a la clase ContactosDBContext (Control + . hace que el IDE le proporcione la librería recomendada)
+Agregue lo siguiente a la clase ContactosDBContext (Control + . hace que el IDE le proporcione la librería recomendada):
 
 	public class ContactosDBContext:DbContext
     	{
@@ -68,7 +68,7 @@ Agregue lo siguiente a la clase ContactosDBContext (Control + . hace que el IDE 
            public DbSet<Contactos> Contactos { get; set; }
     	}
 
-En el archivo appsettings.json agregue lo siguiente para la cadena de Conexión.
+En el archivo appsettings.json agregue lo siguiente para la cadena de Conexión:
 
 	"ConnectionStrings": {
 	   "ContactosConnection": "Server=201701839- 

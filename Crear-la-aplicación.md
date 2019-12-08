@@ -7,7 +7,7 @@ Crear el package.json con lo basico, vaya a la carpeta del proyecto webreactredu
 
 	npm init -y
 
-Comandos para la configuración de la aplicación
+Comandos para la configuración de la aplicación:
 
 	yarn add react react-dom react-router react-router-dom bootstrap reactstrap react-bootstrap redux react-redux 
         redux-devtools-extension redux-thunk react-fetch react-confirm-alert react-md-spinner @fortawesome/fontawesome- 

@@ -27,7 +27,7 @@ Agregue la clase Contactos dentro de la carpeta Models y anexe lo siguiente:
            public string Sexo { get; set; 
 	}
 
-5.- Agregue la clase ContactosViewModel dentro de la carpeta Models y anexe lo siguiente:
+Agregue la clase ContactosViewModel dentro de la carpeta Models y anexe lo siguiente:
 
  	public class ContactosViewModel
 	{

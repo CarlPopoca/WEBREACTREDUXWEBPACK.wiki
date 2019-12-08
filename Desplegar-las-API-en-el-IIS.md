@@ -25,7 +25,6 @@ Abra el administrador de Internet Information Serices (IIS) y siga las siguiente
 	* Por último de clic en el botón Aceptar.
 	* Pruebe el servicio dando clic derecho sobre el sitio web, después en Administrar sitio web y por último en examinar.
 
-
 	Nota: Repita los mismos pasos para desplegar el servicio de usuarios,
 	si desea cambiar los puertos de los servicios considere que podría hacer un cambio en el codigo del aplicativo 
         react. 

@@ -1,13 +1,13 @@
-Genere la carpeta dist que se utilizara a desplegar en producción.
+Generar la carpeta dist que se utilizara a desplegar en producción:
 
 	npx webpack -d
 
 ********************************************************************
-Para crear establecer el directorio como servidor estatico:
+Establecer el directorio como servidor estatico:
 
 	npm install -g serve
 
-Para cambiarle el puerto al server:
+Cambiar el puerto al server:
 
 	serve -s build -l 4000
 
